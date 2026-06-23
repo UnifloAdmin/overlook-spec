@@ -11,4 +11,5 @@ globs: specs/ui/**
 - AI UI: @ag-ui/client for agent streaming
 - Mobile: Capacitor (iOS + Android targets)
 - Auth: JWT from CAMA, stored and refreshed client-side
+- **Primary color: `#ffdb5c`** — use this across all components, themes, and design tokens
 - Specs here cover: pages, components, state, real-time features, mobile-specific behavior
