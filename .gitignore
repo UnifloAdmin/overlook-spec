@@ -1,0 +1,7 @@
+# Cursor agent credentials / user-specific data
+.cursor/mcp.json
+.cursor/settings.json
+.cursor/chat/
+
+# OS
+.DS_Store
