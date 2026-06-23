@@ -1,0 +1,13 @@
+---
+description: Rules for writing auth specs (CAMA)
+globs: specs/auth/**
+---
+
+# Auth Domain (CAMA)
+
+- Project: `CAMA` — .NET 10 Web API
+- Pattern: CQRS, MediatR, EF Core, SignalR hubs
+- Controllers: Auth, Passkey, TwoFactor, Session, DeviceTrust, AccountLockout, UserInsights
+- JWT: issued here, consumed by all other services
+- Integrations: Azure Email, SignalR
+- Specs here cover: registration, login, passkeys, 2FA, device trust, session management, lockout policies

@@ -1,0 +1,13 @@
+---
+description: Rules for writing deployment specs
+globs: specs/deployment/**
+---
+
+# Deployment Domain
+
+- All services are containerized (Dockerfile per service)
+- Compose files: docker-compose.yml (local), docker-compose.prod.yml (prod), docker-compose.acpt.yml (staging)
+- Environments: local, acpt (acceptance), prod
+- Observability: Grafana Cloud + Loki for logs, labels per service
+- CI/CD: GitHub Actions (target platform)
+- Specs here cover: environment configs, release pipelines, infra changes, secrets management, scaling

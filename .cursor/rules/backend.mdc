@@ -1,0 +1,14 @@
+---
+description: Rules for writing backend specs (uniflo.api)
+globs: specs/backend/**
+---
+
+# Backend Domain (uniflo.api)
+
+- Project: `overlookme.api` — .NET 10 Web API
+- Pattern: CQRS, MediatR, FluentValidation, AutoMapper, EF Core, Result<T>
+- Domains: Finance, Health, Productivity, AI, Admin
+- Integrations: Plaid (banking), OpenRouter (LLM), Hangfire (background jobs), Grafana Loki (logs)
+- Auth: JWT validated from CAMA
+- Databases: FIMA (finance), VITA (health), PLAN (productivity), ORCA (misc)
+- Specs here cover: feature endpoints, domain logic, background jobs, integrations

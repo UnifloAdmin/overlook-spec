@@ -1,0 +1,33 @@
+---
+description: Uniflo project overview — read before any task in this repo
+alwaysApply: true
+---
+
+# Uniflo / Overlook Me — Project Overview
+
+This repo contains specs for a multi-product ecosystem. Before acting on any spec:
+
+1. Check `README.md` for the sub-project map.
+2. Check `specs/<domain>/` for existing specs on the topic.
+3. Check `.specify/memory/constitution.md` for project principles.
+4. Never write implementation code in this repo — specs only.
+
+## Sub-projects at a glance
+- **CAMA** — Auth microservice (.NET 10). Passkeys, 2FA, device trust, sessions.
+- **overlookme.api** — Core API (.NET 10, CQRS/MediatR). Finance (Plaid), Health, Productivity, AI.
+- **overlookme.Client** — Web + mobile client (Angular 20, Ionic, Capacitor, PrimeNG, TailwindCSS).
+- **overlook-me.ios** — Native iOS (Swift, SwiftUI).
+- **omi** — AI intelligence layer (Python, FastAPI, LangGraph, pgvector, OpenRouter).
+- **backrail** — Admin panel (Angular 21).
+- **limen** — Reusable .NET 10 API boilerplate (CQRS foundation).
+
+## Databases
+| Alias | Purpose |
+|---|---|
+| FIMA | Finance data |
+| VITA | Health data |
+| PLAN | Productivity / tasks |
+| ORCA | Shared/misc |
+
+## Auth flow
+JWT issued by CAMA. All other services validate against CAMA's issuer. Passkeys + 2FA supported.

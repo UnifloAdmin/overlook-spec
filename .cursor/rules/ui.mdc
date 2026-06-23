@@ -1,0 +1,14 @@
+---
+description: Rules for writing UI specs (overlookme.Client)
+globs: specs/ui/**
+---
+
+# UI Domain (overlookme.Client)
+
+- Project: `overlookme.Client` — Angular 20, Ionic 8, Capacitor 8
+- UI libraries: Angular Material, PrimeNG, TailwindCSS 4, AG Grid, ApexCharts, GSAP
+- Real-time: SignalR (@microsoft/signalr)
+- AI UI: @ag-ui/client for agent streaming
+- Mobile: Capacitor (iOS + Android targets)
+- Auth: JWT from CAMA, stored and refreshed client-side
+- Specs here cover: pages, components, state, real-time features, mobile-specific behavior

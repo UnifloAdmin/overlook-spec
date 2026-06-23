@@ -1,0 +1,10 @@
+---
+description: Rules for writing admin panel specs (backrail)
+globs: specs/admin/**
+---
+
+# Admin Domain (backrail)
+
+- Project: `backrail` — Angular 21
+- Testing: Vitest
+- Specs here cover: admin screens, user management, system dashboards, data tools

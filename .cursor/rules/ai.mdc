@@ -1,0 +1,15 @@
+---
+description: Rules for writing AI/intelligence specs (omi)
+globs: specs/ai/**
+---
+
+# AI Domain (omi)
+
+- Project: `omi` — Python, FastAPI (port 8100), LangGraph, LangChain
+- LLM: OpenRouter (primary: nvidia/nemotron, fallback: gemma-3-27b)
+- Embeddings: all-MiniLM-L6-v2 (local, 384-dim)
+- Vector DB: PostgreSQL + pgvector
+- Source data: MSSQL read-only (FIMA, VITA, PLAN, ORCA)
+- Agents: Supervisor (router) → Finance, Health, Productivity, Insights
+- Endpoints: /api/v1/insights, /api/v1/agents, /api/v1/chat, /ws/chat/{user_id}
+- Specs here cover: agent behaviors, RAG pipelines, new agent types, LLM prompt patterns

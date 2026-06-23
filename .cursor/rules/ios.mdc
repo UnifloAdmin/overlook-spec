@@ -1,0 +1,12 @@
+---
+description: Rules for writing iOS specs (overlook-me.ios)
+globs: specs/ios/**
+---
+
+# iOS Domain (overlook-me.ios)
+
+- Project: `overlook-me.ios` — Swift, SwiftUI, SPM
+- Dependencies: plaid-link-ios-spm (v6.4.3)
+- Auth: passkeys + JWT (aligns with CAMA)
+- Navigation: SideNavigationView (custom side nav)
+- Specs here cover: screens, native features, Plaid link flows, biometric auth, notifications
